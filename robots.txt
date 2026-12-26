@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://peonysharehouse.github.io/sitemap.xml
