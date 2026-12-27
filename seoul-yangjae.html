@@ -36,6 +36,15 @@
   <link rel="preload" href="assets/fonts/SUIT-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="branch.css">
+  <style>
+    /* 핵심 구조 요약 — '거실 · 주방' 옵션 목록은 한 줄에 안 들어가면 어절 단위로 자연스럽게 줄바꿈 */
+    @media (min-width: 900px) {
+      .glance-cell__sub--wrap {
+        white-space: normal;
+        word-break: keep-all;
+      }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -136,19 +145,19 @@
               </span>
             </li>
             <li class="glance-cell">
-              <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4.6 10.6h14.8v3.1a4.8 4.8 0 0 1-4.8 4.8H9.4a4.8 4.8 0 0 1-4.8-4.8v-3.1Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 10.6V8.9a2.4 2.4 0 0 1 2.4-2.4h1.8a2.4 2.4 0 0 1 2.4 2.4v1.7M12 4.2v2.3M9.6 7.2h4.8M8.6 20.1l-.5-1.6M15.4 20.1l.5-1.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
+              <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.6 11V8.6a2.1 2.1 0 0 1 4.2 0V10h4.4V8.6a2.1 2.1 0 0 1 4.2 0V11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12.7a2.1 2.1 0 0 1 4.2 0V14.3h8.6v-1.6a2.1 2.1 0 0 1 4.2 0v2.5a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2v-2.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">주방</span>
-                <strong class="glance-cell__value">가스레인지</strong>
-                <span class="glance-cell__sub">대형 냉장고 · 정수기</span>
+                <span class="glance-cell__label">거실 · 주방</span>
+                <strong class="glance-cell__value">감각적인 리모델링</strong>
+                <span class="glance-cell__sub glance-cell__sub--wrap">로봇청소기 · 정수기 · 대형 냉장고 · 밥솥 · 전자레인지</span>
               </span>
             </li>
             <li class="glance-cell">
-              <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.6 11V8.6a2.1 2.1 0 0 1 4.2 0V10h4.4V8.6a2.1 2.1 0 0 1 4.2 0V11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12.7a2.1 2.1 0 0 1 4.2 0V14.3h8.6v-1.6a2.1 2.1 0 0 1 4.2 0v2.5a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2v-2.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
+              <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="3.8" y="4.6" width="16.4" height="4.2" rx="1.4" stroke="currentColor" stroke-width="1.9"/><path d="M5.6 8.8v8.6a2.1 2.1 0 0 0 2.1 2.1h8.6a2.1 2.1 0 0 0 2.1-2.1V8.8M9.7 12.6h4.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">거실</span>
-                <strong class="glance-cell__value">에어컨</strong>
-                <span class="glance-cell__sub">테이블 · 전용 창고</span>
+                <span class="glance-cell__label">피오니 전용 창고</span>
+                <strong class="glance-cell__value">전용 수납 공간</strong>
+                <span class="glance-cell__sub">대형 캐리어 · 계절 짐 보관</span>
               </span>
             </li>
             <li class="glance-cell">
