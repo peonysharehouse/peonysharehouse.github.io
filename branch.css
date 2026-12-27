@@ -3,45 +3,6 @@
    기존 styles.css 의 토큰·컴포넌트 위에 지점 페이지 전용 스타일만 추가
    ========================================================= */
 
-/* ---------- Header: 지점 이동 칩 ---------- */
-.site-header__inner--branch {
-  gap: 12px;
-}
-.branch-switch {
-  display: inline-flex;
-  align-items: center;
-  gap: 2px;
-  flex: 0 0 auto;
-  padding: 3px;
-  background: var(--white);
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  box-shadow: 0 3px 10px rgba(58, 47, 42, 0.05);
-}
-.branch-switch__link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 5px 11px;
-  border-radius: 999px;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: -0.01em;
-  line-height: 1.3;
-  color: var(--sub);
-  text-decoration: none;
-  white-space: nowrap;
-  transition: color 0.2s ease, background 0.2s ease;
-}
-.branch-switch__link:hover {
-  color: var(--ink);
-}
-.branch-switch__link[aria-current="page"] {
-  background: var(--ink);
-  color: #fff;
-  box-shadow: 0 3px 8px rgba(58, 47, 42, 0.18);
-}
-
 /* ---------- 1. 지점 헤더 ---------- */
 .branch-hero {
   position: relative;
@@ -678,21 +639,6 @@
    모바일 (899px 이하)
    ========================================================= */
 @media (max-width: 899px) {
-  /* header 지점 칩 */
-  .site-header__inner--branch {
-    gap: 8px;
-  }
-  .branch-switch {
-    padding: 2px;
-  }
-  .branch-switch__link {
-    padding: 4px 10px;
-    font-size: 11px;
-  }
-  .branch-switch__link[aria-current="page"] {
-    box-shadow: 0 2px 6px rgba(58, 47, 42, 0.16);
-  }
-
   /* 지점 헤더 */
   .branch-hero {
     padding: 14px 0 0;
@@ -1008,25 +954,6 @@
   color: var(--ink-soft);
   letter-spacing: -0.02em;
   line-height: 1.5;
-}
-
-@media (min-width: 900px) {
-  .site-header__inner--branch {
-    position: relative;
-    justify-content: flex-start;
-  }
-  .site-header__inner--branch .page-tabs {
-    position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    margin: 0;
-  }
-  .site-header__inner--branch .branch-switch {
-    margin-left: auto;
-  }
-  .site-header__inner--branch .nav {
-    margin-left: 0;
-  }
 }
 
 @media (max-width: 899px) {

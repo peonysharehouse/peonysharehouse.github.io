@@ -51,23 +51,25 @@
 
   <!-- ===== HEADER ===== -->
   <header class="site-header">
-    <div class="container site-header__inner site-header__inner--branch">
+    <div class="container site-header__inner">
       <a class="brand" href="index.html" aria-label="피오니쉐어하우스 — 홈으로">
         <img class="brand__logo" src="assets/logo.png" width="32" height="32" alt="">
         <span class="brand__name">피오니쉐어하우스</span>
       </a>
 
-      <!-- 페이지 탭 (홈 | 입주·FAQ) -->
+      <!-- 페이지 탭 (홈 | 지점 ▾ | Q&A) -->
       <nav class="page-tabs" aria-label="페이지 이동">
-        <a class="page-tabs__link" href="index.html" aria-current="true">홈</a>
-        <a class="page-tabs__link" href="faq.html">입주·FAQ</a>
-      </nav>
-
-      <!-- 지점 이동 칩 -->
-      <nav class="branch-switch" aria-label="지점 이동">
-        <a class="branch-switch__link" href="songdo-lake.html">송도 레이크점</a>
-        <a class="branch-switch__link" href="songdo-ocean.html">송도 오션점</a>
-        <a class="branch-switch__link" href="seoul-yangjae.html" aria-current="page">서울 양재점</a>
+        <a class="page-tabs__link" href="index.html">홈</a>
+        <details class="page-tabs__drop">
+          <summary class="page-tabs__link page-tabs__summary is-active">지점<svg class="page-tabs__caret" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
+          <div class="page-tabs__menu">
+            <a class="page-tabs__menu-link" href="songdo-lake.html">송도 레이크점</a>
+            <a class="page-tabs__menu-link" href="songdo-ocean.html">송도 오션점</a>
+            <a class="page-tabs__menu-link" href="seoul-yangjae.html" aria-current="page">서울 양재점</a>
+            <a class="page-tabs__menu-all" href="index.html#branches">지점 전체 보기</a>
+          </div>
+        </details>
+        <a class="page-tabs__link" href="faq.html">Q&amp;A</a>
       </nav>
 
       <nav class="nav" aria-label="상담">
