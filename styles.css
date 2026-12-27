@@ -314,6 +314,11 @@ a {
   white-space: nowrap;
   transition: color 0.2s ease, background 0.2s ease;
 }
+/* 짧은 라벨(홈·Q&A) 알약 폭 보강 — PC에서도 균형 있는 터치 영역 */
+.page-tabs__link[href="index.html"],
+.page-tabs__link[href="faq.html"] {
+  min-width: 66px;
+}
 .page-tabs__link:hover {
   color: var(--ink);
 }
@@ -1232,6 +1237,10 @@ a {
     font-size: 11.5px;
     letter-spacing: -0.03em;
   }
+  .page-tabs__link[href="index.html"],
+  .page-tabs__link[href="faq.html"] {
+    min-width: 50px;
+  }
   .page-tabs__link[aria-current="page"] {
     box-shadow: 0 3px 8px rgba(238, 83, 50, 0.22);
   }
@@ -1821,6 +1830,10 @@ a {
     padding: 5px 7px;
     font-size: 11px;
     letter-spacing: -0.04em;
+  }
+  .page-tabs__link[href="index.html"],
+  .page-tabs__link[href="faq.html"] {
+    min-width: 44px;
   }
 }
 
