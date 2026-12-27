@@ -344,7 +344,7 @@
   height: 15px;
 }
 
-/* ---------- 4. 방 안내 / 5. 공용 공간 핵심 옵션 ---------- */
+/* ---------- 4. 방 안내 / 5. 공용 공간 핵심 옵션 (미니 사진 갤러리) ---------- */
 .branch-common .section-head {
   margin-bottom: 14px;
 }
@@ -359,9 +359,10 @@
   letter-spacing: -0.02em;
   line-height: 1.5;
 }
+/* PC 4열 가로 1줄: 주방 | 거실 | 화장실 | 세탁실 */
 .common-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 14px;
   align-items: stretch;
 }
@@ -369,75 +370,87 @@
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: 18px 18px 20px;
   background: var(--white);
   border: 1px solid var(--border);
   border-radius: 20px;
   box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+.common-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--border-strong);
+}
+.common-card__media {
+  position: relative;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #F4E8DC;
+}
+.common-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  transition: transform 0.55s cubic-bezier(0.2, 0.6, 0.2, 1);
+}
+.common-card:hover .common-card__media img {
+  transform: scale(1.05);
+}
+/* 세로 사진인 세탁실은 세탁기·건조기 문이 함께 보이도록 살짝 위쪽 기준 */
+.common-card--laundry .common-card__media img {
+  object-position: 50% 40%;
+}
+.common-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8px;
+  padding: 12px 13px 14px;
 }
 .common-card__head {
   display: flex;
-  align-items: center;
-  gap: 11px;
-}
-.common-card__icon {
-  flex: 0 0 auto;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: var(--peach);
-  color: var(--coral);
-  display: grid;
-  place-items: center;
-}
-.common-card__icon svg {
-  width: 20px;
-  height: 20px;
-}
-.common-card__heading {
+  align-items: baseline;
+  gap: 6px;
   min-width: 0;
 }
 .common-card__eyebrow {
-  font-size: 10px;
+  font-size: 9.5px;
   font-weight: 800;
   color: var(--coral);
-  letter-spacing: 0.15em;
+  letter-spacing: 0.13em;
   line-height: 1.3;
+  white-space: nowrap;
 }
 .common-card__title {
-  margin-top: 1px;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 800;
   letter-spacing: -0.03em;
   line-height: 1.25;
   color: var(--ink);
-}
-.common-card__sub {
-  margin-top: 10px;
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--muted);
-  letter-spacing: -0.01em;
-  line-height: 1.4;
+  white-space: nowrap;
 }
 .opt-list {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
-  margin-top: 12px;
+  gap: 4px;
+  margin-top: 0;
 }
 .opt-chip {
   display: inline-flex;
   align-items: center;
-  padding: 5px 10px;
+  padding: 3px 7px;
   border-radius: 999px;
   background: var(--peach-soft);
   color: var(--ink-soft);
-  font-size: 12px;
+  font-size: 10.5px;
   font-weight: 600;
-  letter-spacing: -0.01em;
-  line-height: 1.35;
+  letter-spacing: -0.015em;
+  line-height: 1.4;
   white-space: nowrap;
 }
 .opt-chip--key {
@@ -450,7 +463,7 @@
   background: var(--coral);
   color: #fff;
   font-weight: 800;
-  box-shadow: 0 4px 10px rgba(238, 83, 50, 0.24);
+  box-shadow: 0 3px 8px rgba(238, 83, 50, 0.22);
 }
 
 /* ---------- 5. 방 안내 (1열 가로형 카드) ---------- */
@@ -820,47 +833,47 @@
     height: 13px;
   }
 
-  /* 공용 공간 핵심 옵션 */
+  /* 공용 공간 핵심 옵션 — 모바일 2×2 미니 사진 */
   .branch-common .section-head {
     margin-bottom: 10px;
   }
   .common-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
   .common-card {
-    padding: 14px 15px 15px;
     border-radius: 16px;
     box-shadow: 0 4px 12px rgba(58, 47, 42, 0.05);
   }
+  .common-card:hover {
+    transform: none;
+    box-shadow: 0 4px 12px rgba(58, 47, 42, 0.05);
+    border-color: var(--border);
+  }
+  .common-card__body {
+    gap: 6px;
+    padding: 9px 9px 11px;
+  }
   .common-card__head {
-    gap: 9px;
-  }
-  .common-card__icon {
-    width: 32px;
-    height: 32px;
-  }
-  .common-card__icon svg {
-    width: 17px;
-    height: 17px;
+    gap: 5px;
   }
   .common-card__eyebrow {
-    font-size: 9px;
+    font-size: 8.5px;
+    letter-spacing: 0.11em;
   }
   .common-card__title {
-    font-size: 16px;
-  }
-  .common-card__sub {
-    margin-top: 8px;
-    font-size: 11px;
+    font-size: 14.5px;
   }
   .opt-list {
-    gap: 5px;
-    margin-top: 10px;
+    gap: 3px;
   }
   .opt-chip {
-    padding: 4px 9px;
-    font-size: 11px;
+    padding: 2px 6px;
+    font-size: 10px;
+    letter-spacing: -0.02em;
+  }
+  .opt-chip--hot {
+    box-shadow: 0 2px 6px rgba(238, 83, 50, 0.2);
   }
 
   /* 방 안내 */
