@@ -245,7 +245,7 @@
 }
 /* ---------- 단지 커뮤니티센터 배너 (송도점 전용) ---------- */
 .community-banner {
-  margin-top: 16px;
+  margin-top: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -344,9 +344,9 @@
   height: 15px;
 }
 
-/* ---------- 4. 공용 공간 상세 옵션 ---------- */
+/* ---------- 4. 방 안내 / 5. 공용 공간 핵심 옵션 ---------- */
 .branch-common .section-head {
-  margin-bottom: 8px;
+  margin-bottom: 14px;
 }
 .branch-rooms .section-head {
   margin-bottom: 8px;
@@ -359,48 +359,21 @@
   letter-spacing: -0.02em;
   line-height: 1.5;
 }
-.common-lead {
-  margin: 0 0 14px;
-  font-size: 14.5px;
-  font-weight: 700;
-  color: var(--ink-soft);
-  letter-spacing: -0.02em;
-  line-height: 1.5;
-}
 .common-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-areas:
-    "kitchen laundry"
-    "living living";
-  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
   align-items: stretch;
 }
 .common-card {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  padding: 22px 22px 24px;
+  padding: 18px 18px 20px;
   background: var(--white);
   border: 1px solid var(--border);
-  border-radius: 22px;
+  border-radius: 20px;
   box-shadow: var(--shadow);
-}
-.common-card--kitchen { grid-area: kitchen; }
-.common-card--laundry { grid-area: laundry; }
-.common-card--living {
-  grid-area: living;
-  display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-  gap: 6px 34px;
-  align-items: start;
-}
-.common-card__intro,
-.common-card__options {
-  min-width: 0;
-}
-.common-card__options .common-card__label:first-child {
-  margin-top: 0;
 }
 .common-card__head {
   display: flex;
@@ -409,8 +382,8 @@
 }
 .common-card__icon {
   flex: 0 0 auto;
-  width: 42px;
-  height: 42px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   background: var(--peach);
   color: var(--coral);
@@ -418,8 +391,8 @@
   place-items: center;
 }
 .common-card__icon svg {
-  width: 22px;
-  height: 22px;
+  width: 20px;
+  height: 20px;
 }
 .common-card__heading {
   min-width: 0;
@@ -439,59 +412,20 @@
   line-height: 1.25;
   color: var(--ink);
 }
-.common-card__desc {
+.common-card__sub {
   margin-top: 10px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  color: var(--ink-soft);
+  color: var(--muted);
   letter-spacing: -0.01em;
-  line-height: 1.5;
-  text-wrap: balance;
-}
-.common-card__label {
-  margin-top: 15px;
-  font-size: 10.5px;
-  font-weight: 800;
-  color: var(--coral);
-  letter-spacing: 0.06em;
-  line-height: 1.3;
-}
-.adv-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-  margin-top: 6px;
-}
-.adv-item {
-  position: relative;
-  padding-left: 14px;
-  font-size: 12.5px;
-  font-weight: 500;
-  color: var(--ink-soft);
-  letter-spacing: -0.01em;
-  line-height: 1.5;
-}
-.adv-item::before {
-  content: "";
-  position: absolute;
-  left: 2px;
-  top: 7px;
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--coral);
-}
-.adv-item strong {
-  color: var(--ink);
-  font-weight: 800;
+  line-height: 1.4;
 }
 .opt-list {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
-  margin-top: 6px;
+  margin-top: 12px;
 }
 .opt-chip {
   display: inline-flex;
@@ -851,7 +785,7 @@
     flex-direction: column;
     align-items: stretch;
     gap: 14px;
-    margin-top: 12px;
+    margin-top: 0;
     padding: 18px 16px 16px;
     border-radius: 18px;
     box-shadow: 0 4px 12px rgba(238, 83, 50, 0.07);
@@ -886,54 +820,39 @@
     height: 13px;
   }
 
-  /* 공용 공간 상세 옵션 */
+  /* 공용 공간 핵심 옵션 */
   .branch-common .section-head {
-    margin-bottom: 6px;
-  }
-  .common-lead {
-    margin: 0 0 10px;
-    font-size: 12px;
-    letter-spacing: -0.015em;
-    line-height: 1.45;
+    margin-bottom: 10px;
   }
   .common-grid {
     grid-template-columns: 1fr;
-    grid-template-areas:
-      "kitchen"
-      "living"
-      "laundry";
     gap: 10px;
   }
   .common-card {
-    padding: 16px 16px 18px;
-    border-radius: 18px;
+    padding: 14px 15px 15px;
+    border-radius: 16px;
     box-shadow: 0 4px 12px rgba(58, 47, 42, 0.05);
-  }
-  .common-card--living {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
   }
   .common-card__head {
     gap: 9px;
   }
   .common-card__icon {
-    width: 34px;
-    height: 34px;
+    width: 32px;
+    height: 32px;
   }
   .common-card__icon svg {
-    width: 18px;
-    height: 18px;
+    width: 17px;
+    height: 17px;
   }
   .common-card__eyebrow {
     font-size: 9px;
   }
   .common-card__title {
-    font-size: 16.5px;
+    font-size: 16px;
   }
-  .common-card__desc {
+  .common-card__sub {
     margin-top: 8px;
-    font-size: 12px;
+    font-size: 11px;
   }
   .opt-list {
     gap: 5px;
@@ -1008,26 +927,6 @@
     font-size: 12px;
     letter-spacing: -0.015em;
     line-height: 1.45;
-  }
-
-  /* 공용 카드 라벨 · 장점 */
-  .common-card__label {
-    margin-top: 14px;
-    font-size: 9.5px;
-  }
-  .adv-list {
-    gap: 3px;
-    margin-top: 5px;
-  }
-  .adv-item {
-    padding-left: 12px;
-    font-size: 11.5px;
-    line-height: 1.45;
-  }
-  .adv-item::before {
-    top: 6px;
-    width: 5px;
-    height: 5px;
   }
 
   /* 하단 CTA */
