@@ -1721,6 +1721,38 @@ a {
     font-size: 11.5px;
   }
 
+  /* 입주·FAQ 모바일 전용 — 문의 안내 + 연락 아이콘 4개 (index 모바일 상단 .contact와 동일한 아이콘) */
+  .faq-contact .section-head {
+    margin-bottom: 10px;
+  }
+  .faq-contact__card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 18px 12px 8px;
+    background: var(--peach);
+    border-radius: 18px;
+    text-align: center;
+  }
+  .faq-contact__title {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .faq-contact__desc {
+    margin-top: 3px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .faq-contact .contact {
+    margin-top: 14px;
+  }
+
   /* Footer — 얇은 1줄 */
   .site-footer {
     margin-top: 28px;
