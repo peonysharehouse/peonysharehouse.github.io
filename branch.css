@@ -406,25 +406,26 @@
   align-items: center;
   padding: 3px 7px;
   border-radius: 999px;
-  background: var(--peach-soft);
-  color: var(--ink-soft);
+  background: #FAF7F4;
+  color: #5C514B;
   font-size: 10.5px;
   font-weight: 600;
   letter-spacing: -0.015em;
   line-height: 1.4;
   white-space: nowrap;
+  box-shadow: inset 0 0 0 1px #EAE2DA;
 }
 .opt-chip--key {
-  background: var(--peach);
-  color: var(--coral-dark);
-  font-weight: 700;
-  box-shadow: inset 0 0 0 1px rgba(238, 83, 50, 0.18);
+  background: #FAF7F4;
+  color: #5C514B;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px #EAE2DA;
 }
 .opt-chip--hot {
-  background: var(--coral);
-  color: #fff;
-  font-weight: 800;
-  box-shadow: 0 3px 8px rgba(238, 83, 50, 0.22);
+  background: #F6ECE6;
+  color: #7D4F42;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px #E7D6CC;
 }
 
 /* ---------- 5. 방 안내 (1열 가로형 카드) ---------- */
@@ -558,7 +559,7 @@
   letter-spacing: -0.01em;
   line-height: 1.35;
   white-space: nowrap;
-  box-shadow: inset 0 0 0 1px rgba(122, 100, 88, 0.08);
+  box-shadow: inset 0 0 0 1px #EAE2DA;
 }
 .room-chip--point {
   background: #F8F0EC;
@@ -821,7 +822,7 @@
     letter-spacing: -0.02em;
   }
   .opt-chip--hot {
-    box-shadow: 0 2px 6px rgba(238, 83, 50, 0.2);
+    box-shadow: inset 0 0 0 1px #E7D6CC;
   }
 
   /* 방 안내 */
