@@ -38,6 +38,10 @@
   <link rel="stylesheet" href="branch.css?v=20261228e">
   <style>
     /* 핵심 구조 요약 — 주방 옵션 목록은 한 줄에 안 들어가면 어절 단위로 자연스럽게 줄바꿈 */
+    .glance-cell__sub--wrap .glance-kw { white-space: nowrap; }
+    @media (max-width: 389px) {
+      .glance-cell__sub--wrap .glance-kw { white-space: normal; }
+    }
     @media (min-width: 900px) {
       .glance-cell__sub--wrap {
         white-space: normal;
@@ -147,7 +151,7 @@
               <span class="glance-cell__body">
                 <span class="glance-cell__label">주방</span>
                 <strong class="glance-cell__value">깨끗한 신축</strong>
-                <span class="glance-cell__sub glance-cell__sub--wrap">정수기·전자레인지·전기밥솥·포트·냄비·프라이팬·식기·조리도구 일체</span>
+                <span class="glance-cell__sub glance-cell__sub--wrap"><span class="glance-kw">정수기·전자레인지·밥솥·포트</span> <span class="glance-kw">식기·조리도구 일체</span></span>
               </span>
             </li>
             <li class="glance-cell">
