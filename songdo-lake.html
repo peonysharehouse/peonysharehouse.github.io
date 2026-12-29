@@ -36,6 +36,19 @@
   <link rel="preload" href="assets/fonts/SUIT-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=20261228c">
   <link rel="stylesheet" href="branch.css?v=20261229a">
+  <style>
+    /* 신축 주방 보조 줄 — '포트·' 뒤에 식기가 이어지도록 가운뎃점 통일
+       · 440px 미만: '포트·' 점을 그대로 표시하고, 첫 묶음만 단어 단위로 자연 줄바꿈
+       · 440px 이상: 구분점은 branch.css의 ::after(" ·")만 표시하고 모바일용 점은 숨김 */
+    .glance-kw__tail { white-space: nowrap; }
+    @media (max-width: 439px) {
+      .glance-kw--long { white-space: normal; }
+    }
+    @media (min-width: 440px) {
+      .glance-kw--dot { white-space: normal; }
+      .glance-kw--dot .glance-kw__dot { display: none; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -134,7 +147,7 @@
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4.6 10.6h14.8v3.1a4.8 4.8 0 0 1-4.8 4.8H9.4a4.8 4.8 0 0 1-4.8-4.8v-3.1Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 10.6V8.9a2.4 2.4 0 0 1 2.4-2.4h1.8a2.4 2.4 0 0 1 2.4 2.4v1.7M12 4.2v2.3M9.6 7.2h4.8M8.6 20.1l-.5-1.6M15.4 20.1l.5-1.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
                 <strong class="glance-cell__title">신축 주방</strong>
-                <span class="glance-cell__sub"><span class="glance-kw glance-kw--long">정수기·전자레인지·밥솥·포트</span> <span class="glance-kw">식기·조리도구 일체</span></span>
+                <span class="glance-cell__sub"><span class="glance-kw glance-kw--long glance-kw--dot">정수기·전자레인지·밥솥·<span class="glance-kw__tail">포트<span class="glance-kw__dot">·</span></span></span><span class="glance-kw">식기·조리도구 일체</span></span>
               </span>
             </li>
             <li class="glance-cell">
