@@ -35,20 +35,7 @@
   <link rel="preload" href="assets/fonts/SUIT-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/SUIT-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=20261228c">
-  <link rel="stylesheet" href="branch.css?v=20261228e">
-  <style>
-    /* 핵심 구조 요약 — 주방 옵션 목록은 한 줄에 안 들어가면 어절 단위로 자연스럽게 줄바꿈 */
-    .glance-cell__sub--wrap .glance-kw { white-space: nowrap; }
-    @media (max-width: 389px) {
-      .glance-cell__sub--wrap .glance-kw { white-space: normal; }
-    }
-    @media (min-width: 900px) {
-      .glance-cell__sub--wrap {
-        white-space: normal;
-        word-break: keep-all;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="branch.css?v=20261229a">
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -125,49 +112,43 @@
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.5 18.5v-8.2A2.3 2.3 0 0 1 5.8 8h12.4a2.3 2.3 0 0 1 2.3 2.3v8.2M3.5 14.5h17M7 8V6.4A1.9 1.9 0 0 1 8.9 4.5h6.2A1.9 1.9 0 0 1 17 6.4V8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">방</span>
-                <strong class="glance-cell__value">5개</strong>
+                <strong class="glance-cell__title">방 5개</strong>
                 <span class="glance-cell__sub">전부 여성전용 1인실</span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.6" stroke="currentColor" stroke-width="1.9"/><path d="M4.9 20c.9-3.5 3.7-5.6 7.1-5.6s6.2 2.1 7.1 5.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">인원</span>
-                <strong class="glance-cell__value">5명</strong>
+                <strong class="glance-cell__title">인원 5명</strong>
                 <span class="glance-cell__sub">소규모 · 관리비 1/n</span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 12.6h16v2.1A4.3 4.3 0 0 1 15.7 19H8.3A4.3 4.3 0 0 1 4 14.7v-2.1Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M7.6 12.6V6.4a2.2 2.2 0 0 1 4.4 0v.9M6.6 20.2l.9-1.5M17.4 20.2l-.9-1.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">화장실</span>
-                <strong class="glance-cell__value">2개</strong>
+                <strong class="glance-cell__title">화장실 2개</strong>
                 <span class="glance-cell__sub">공용 1 + 플랫룸 전용 1</span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4.6 10.6h14.8v3.1a4.8 4.8 0 0 1-4.8 4.8H9.4a4.8 4.8 0 0 1-4.8-4.8v-3.1Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8.7 10.6V8.9a2.4 2.4 0 0 1 2.4-2.4h1.8a2.4 2.4 0 0 1 2.4 2.4v1.7M12 4.2v2.3M9.6 7.2h4.8M8.6 20.1l-.5-1.6M15.4 20.1l.5-1.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">주방</span>
-                <strong class="glance-cell__value">깨끗한 신축</strong>
-                <span class="glance-cell__sub glance-cell__sub--wrap"><span class="glance-kw">정수기·전자레인지·밥솥·포트</span> <span class="glance-kw">식기·조리도구 일체</span></span>
+                <strong class="glance-cell__title">신축 주방</strong>
+                <span class="glance-cell__sub"><span class="glance-kw glance-kw--long">정수기·전자레인지·밥솥·포트</span> <span class="glance-kw">식기·조리도구 일체</span></span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.6 11V8.6a2.1 2.1 0 0 1 4.2 0V10h4.4V8.6a2.1 2.1 0 0 1 4.2 0V11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12.7a2.1 2.1 0 0 1 4.2 0V14.3h8.6v-1.6a2.1 2.1 0 0 1 4.2 0v2.5a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2v-2.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">거실</span>
-                <strong class="glance-cell__value">오픈형</strong>
-                <span class="glance-cell__sub">로봇청소기 · 기가 와이파이 · 공원뷰</span>
+                <strong class="glance-cell__title">오픈형 거실</strong>
+                <span class="glance-cell__sub"><span class="glance-kw">로봇청소기·기가와이파이</span> <span class="glance-kw">공원뷰</span></span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><rect x="5" y="3.8" width="14" height="16.4" rx="3" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="13" r="3.5" stroke="currentColor" stroke-width="1.9"/><path d="M8.4 7.5h.01M11 7.5h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
-                <span class="glance-cell__label">세탁실</span>
-                <strong class="glance-cell__value">세탁기 · 건조기 · 분리수거함</strong>
-                <span class="glance-cell__sub">독립 세탁실 · 소음 차단</span>
+                <strong class="glance-cell__title">독립 세탁실</strong>
+                <span class="glance-cell__sub"><span class="glance-kw">세탁기·건조기</span> <span class="glance-kw">분리수거함·소음차단</span></span>
               </span>
             </li>
           </ul>
