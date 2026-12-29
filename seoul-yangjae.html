@@ -36,6 +36,19 @@
   <link rel="preload" href="assets/fonts/SUIT-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=20261228c">
   <link rel="stylesheet" href="branch.css?v=20261229a">
+  <style>
+    /* 주방 보조 줄 — '밥솥·' 뒤에 렌지가 이어지도록 가운뎃점 통일
+       · 440px 미만: '밥솥·' 점을 그대로 표시하고, 첫 묶음만 단어 단위로 자연 줄바꿈
+       · 440px 이상: 구분점은 branch.css의 ::after(" ·")만 표시하고 모바일용 점은 숨김 */
+    .glance-kw__tail { white-space: nowrap; }
+    @media (max-width: 439px) {
+      .glance-kw--long { white-space: normal; }
+    }
+    @media (min-width: 440px) {
+      .glance-kw--dot { white-space: normal; }
+      .glance-kw--dot .glance-kw__dot { display: none; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">본문 바로가기</a>
@@ -111,28 +124,28 @@
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M3.5 18.5v-8.2A2.3 2.3 0 0 1 5.8 8h12.4a2.3 2.3 0 0 1 2.3 2.3v8.2M3.5 14.5h17M7 8V6.4A1.9 1.9 0 0 1 8.9 4.5h6.2A1.9 1.9 0 0 1 17 6.4V8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
               <span class="glance-cell__body">
                 <strong class="glance-cell__title">방 6개</strong>
-                <span class="glance-cell__sub">전부 여성전용 1인실</span>
+                <span class="glance-cell__sub">여성전용 1인실로 구성</span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.6" stroke="currentColor" stroke-width="1.9"/><path d="M4.9 20c.9-3.5 3.7-5.6 7.1-5.6s6.2 2.1 7.1 5.6" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
                 <strong class="glance-cell__title">인원 최대 5~6명</strong>
-                <span class="glance-cell__sub">소규모</span>
+                <span class="glance-cell__sub">프라이빗한 소인원</span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M4 12.6h16v2.1A4.3 4.3 0 0 1 15.7 19H8.3A4.3 4.3 0 0 1 4 14.7v-2.1Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M7.6 12.6V6.4a2.2 2.2 0 0 1 4.4 0v.9M6.6 20.2l.9-1.5M17.4 20.2l-.9-1.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg></span>
               <span class="glance-cell__body">
                 <strong class="glance-cell__title">화장실 2개</strong>
-                <span class="glance-cell__sub">욕실1 욕조 + 욕실2</span>
+                <span class="glance-cell__sub">1개당 2~3분 사용</span>
               </span>
             </li>
             <li class="glance-cell">
               <span class="glance-cell__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M5.6 11V8.6a2.1 2.1 0 0 1 4.2 0V10h4.4V8.6a2.1 2.1 0 0 1 4.2 0V11" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M3.5 12.7a2.1 2.1 0 0 1 4.2 0V14.3h8.6v-1.6a2.1 2.1 0 0 1 4.2 0v2.5a2.2 2.2 0 0 1-2.2 2.2H5.7a2.2 2.2 0 0 1-2.2-2.2v-2.5Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg></span>
               <span class="glance-cell__body">
-                <strong class="glance-cell__title">거실·주방 리모델링</strong>
-                <span class="glance-cell__sub"><span class="glance-kw">로봇청소기·정수기·밥솥</span> <span class="glance-kw">대형 냉장고·전자레인지</span></span>
+                <strong class="glance-cell__title">인테리어 거실·주방</strong>
+                <span class="glance-cell__sub"><span class="glance-kw glance-kw--long glance-kw--dot">로봇청소기·정수기·<span class="glance-kw__tail">밥솥<span class="glance-kw__dot">·</span></span></span><span class="glance-kw">렌지·식기·조리도구 일체</span></span>
               </span>
             </li>
             <li class="glance-cell">
@@ -318,7 +331,7 @@
         <div class="common-grid">
           <article class="common-card common-card--kitchen">
             <figure class="common-card__media">
-              <img src="assets/common/yangjae_common_kitchen.jpg" width="936" height="692" alt="서울 양재점 공용 주방 — 정수기·싱크대와 대형 냉장고" loading="lazy" decoding="async">
+              <img src="assets/common/yangjae_common_kitchen_v2.jpg" width="550" height="413" alt="서울 양재점 공용 주방 — 가스레인지·싱크대·밥솥과 화이트 수납장" loading="lazy" decoding="async">
             </figure>
             <div class="common-card__body">
               <header class="common-card__head">
